@@ -10,8 +10,8 @@ Ces contenus sont quasiment tous répartis dans différents types de playlists :
 
 + Les **cours** abordent les notions essentielles qui me semblent incontournables.
 + Les **tutoriels** viennent en complément des cours et abordent des notions plus spécifiques.
-+ Les **exercices** (au format court) permettent de réviser ce qui est enseigné dans les cours.
-+ Les **projets** (au format long) offrent un exemple d'application concret des cours et tutoriels.
++ Les **exercices** permettent de réviser ce qui est enseigné dans les cours.
++ Les **projets** montrent, du début à la fin, la création de quelque chose (ex : applications, musique, modèle 3D, ...).
 
 ---
 
