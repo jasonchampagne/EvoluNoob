@@ -13,9 +13,6 @@ Ces contenus sont répartis dans différents types de playlists (sauf exception)
 + Les **exercices** (au format court) permettent de réviser ce qui est enseigné dans les cours.
 + Les **projets** (au format long) offrent un exemple d'application concret des cours et tutoriels.
 
-> [!Note]
-> Si vous voulez utiliser les mêmes outils que dans les vidéos (éditeur, thème de couleurs, extensions, système, ...), jetez un oeil du côté de la [configuration](https://github.com/jasonchampagne/EvoluNoob/blob/main/configuration.md) pour avoir toutes les informations.
-
 ---
 
 ## Par où commencer ?
