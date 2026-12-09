@@ -6,7 +6,7 @@
 
 La chaîne [EvoluNoob](https://youtube.com/@evolunoob), anciennement _FormationVidéo_, est l'endroit où je partage quelques unes de mes passions, dans des domaines techniques et artistiques.
 
-Ces contenus sont répartis dans différents types de playlists (sauf exception) :
+Ces contenus sont quasiment tous répartis dans différents types de playlists :
 
 + Les **cours** abordent les notions essentielles qui me semblent incontournables.
 + Les **tutoriels** viennent en complément des cours et abordent des notions plus spécifiques.
