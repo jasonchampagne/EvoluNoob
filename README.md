@@ -31,7 +31,7 @@ Elle est le point de départ de tout et vous donnera les « outils » pour appre
 ## Vidéos disponibles
 
 > [!NOTE]
-> _Les éventuelles ressources (codes source, illustrations, documents, ...) sont accessibles **pour les souscripteurs uniquement** sur le [Discord VIP (EvoluNoob)](https://discord.gg/7mJaJ6Js2Z)_
+> _Les éventuelles ressources (codes source, illustrations, documents, ...) sont accessibles, **pour tous les souscripteurs**, sur le [Discord VIP (EvoluNoob)](https://discord.gg/7mJaJ6Js2Z)_
 
 |NOM|CONTENUS|DESCRIPTION|-|
 |--:|:--|:--|:--:|
