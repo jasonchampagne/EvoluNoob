@@ -90,6 +90,7 @@ Elle est le point de départ de tout et vous donnera les « outils » pour appre
 |**Immersion**|🔗[cours](https://www.youtube.com/playlist?list=PLrSOXFDHBtfHbVuhQbfGik2YouR-UtPQV)|_(Description à venir quand la playlist sera terminée)_|🟣|
 |Impress|||🟢|
 |Inkscape|||🟢|
+|**IA**|🔗[cours](https://www.youtube.com/playlist?list=PLDYXVlXYBKY0)|Ensemble des technologies qui permettent à des machines d'analyser des informations, d'apprendre, de raisonner et de réaliser des tâches qui nécessitent habituellement des capacités humaines|🟣|
 |Japonais|||🔴|
 |**Java**|🔗[cours](https://www.youtube.com/playlist?list=PLrSOXFDHBtfGh4I9gaRvDA_A6JCO9iNDN)<br>🔗[tutoriels](https://www.youtube.com/playlist?list=PLE_RFWBD3d8g)<br>🔗[exercices](https://www.youtube.com/playlist?list=PLInwEC_nlJXI)|Langage de programmation reposant sur une machine virtuelle, conçu pour être portable et robuste|🔵|
 |**JavaFX**|🔗[cours](https://www.youtube.com/playlist?list=PLrSOXFDHBtfGs40s2u_cspUO4UPeVTrO4)|Bibliothèque graphique destinée à la création d'interfaces graphiques riches pour les applications Java|🟡|
